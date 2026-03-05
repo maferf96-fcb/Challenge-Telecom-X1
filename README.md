@@ -1,5 +1,5 @@
-📊 **Telecom X – Análisis de Evasión de Clientes (Churn)**
-📌 Descripción del Proyecto
+<h1> 📊 Telecom X – Análisis de Evasión de Clientes (Churn) </h1>
+<h2> 📌 Descripción del Proyecto </h2>
 
 Este proyecto analiza la evasión de clientes (Churn) en la empresa de telecomunicaciones Telecom X.
 El objetivo es identificar los factores que influyen en la cancelación del servicio mediante técnicas de ETL (Extracción, Transformación y Carga) y Análisis Exploratorio de Datos (EDA).
@@ -8,49 +8,49 @@ A partir de este análisis se generan insights estratégicos que pueden ayudar a
 
 El proyecto forma parte del Challenge Telecom X del programa de formación de Alura Latam.
 
-🎯 Objetivos del Proyecto
+<h2> 🎯 Objetivos del Proyecto </h2>
 
-Analizar la distribución de la evasión de clientes.
+* Analizar la distribución de la evasión de clientes.
 
-Identificar variables categóricas asociadas al churn.
+* Identificar variables categóricas asociadas al churn.
 
-Comparar variables numéricas entre clientes que cancelan y los que permanecen.
+* Comparar variables numéricas entre clientes que cancelan y los que permanecen.
 
-Explorar correlaciones entre variables relevantes.
+* Explorar correlaciones entre variables relevantes.
 
-Generar insights que apoyen la toma de decisiones.
+* Generar insights que apoyen la toma de decisiones.
 
-Sentar bases para futuros modelos predictivos de churn.
+* Sentar bases para futuros modelos predictivos de churn.
 
-⚙️ Entorno de Desarrollo
+<h2> ⚙️ Entorno de Desarrollo </h2>
 
 El proyecto fue desarrollado en:
 
-Google Colab
+* Google Colab
 
-Jupyter Notebook
+* Jupyter Notebook
 
-🧠 Tecnologías Utilizadas
+<h2> 🧠 Tecnologías Utilizadas </h2>
 
-Python
+* Python
 
-📚 Librerías Utilizadas
+<h2> 📚 Librerías Utilizadas </h2>
 
-Pandas – Manipulación y análisis de datos
+* Pandas – Manipulación y análisis de datos
 
-NumPy – Operaciones numéricas
+* NumPy – Operaciones numéricas
 
-Matplotlib – Visualización de datos
+* Matplotlib – Visualización de datos
 
-Seaborn – Visualización estadística avanzada
+* Seaborn – Visualización estadística avanzada
 
-Plotly – Visualizaciones interactivas
+* Plotly – Visualizaciones interactivas
 
-📂 Metodología del Proyecto
+<h2> 📂 Metodología del Proyecto </h2>
 
 El proyecto se desarrolló siguiendo un flujo típico de análisis de datos:
 
-1️⃣ Extracción y Transformación (ETL)
+<h3> 1️⃣ Extracción y Transformación (ETL) </h3>
 
 Se realizaron las siguientes tareas:
 
@@ -60,13 +60,7 @@ Normalización del archivo JSON con información anidada
 
 Conversión de los datos a un DataFrame
 
-Revisión de:
-
-valores nulos
-
-valores duplicados
-
-inconsistencias
+Revisión de: valores nulos, valores duplicados, inconsistencias
 
 Conversión de variables al tipo correcto
 
@@ -76,17 +70,11 @@ Estandarización de variables binarias (Yes / No)
 
 Traducción de columnas a español
 
-Creación de nuevas variables como:
+Creación de nuevas variables como: Cuentas_diarias
 
-Cuentas_diarias
+Dataset final aproximado: 7,000+ registros, 21 variables
 
-Dataset final aproximado:
-
-7,000+ registros
-
-21 variables
-
-📊 Análisis Exploratorio de Datos (EDA)
+<h3> 📊 Análisis Exploratorio de Datos (EDA) </h3>
 
 El análisis exploró tanto variables categóricas como numéricas para identificar patrones relacionados con la evasión.
 
@@ -138,11 +126,11 @@ Los clientes con cargos mensuales más altos presentan mayor probabilidad de chu
 
 El total gastado está fuertemente relacionado con la antigüedad del cliente.
 
-🔗 Análisis de correlación
+<h3> 🔗 Análisis de correlación </h3>
 
 Se generó una matriz de correlación entre variables numéricas para identificar relaciones importantes.
 
-Resultados:
+<h3> Resultados: </h3>
 
 Antigüedad (tenure) tiene correlación negativa con el churn.
 
@@ -150,27 +138,27 @@ Cargos mensuales y diarios presentan relación positiva con la evasión.
 
 Total gastado se correlaciona fuertemente con la antigüedad.
 
-🔍 Principales Insights
+<h3> 🔍 Principales Insights </h3>
 
 El análisis permitió identificar varios factores clave asociados a la evasión:
 
-📉 Vulnerabilidad en contratos
+<h4> 📉 Vulnerabilidad en contratos </h4>
 
 Los clientes con contratos mes a mes presentan mayor probabilidad de cancelar el servicio.
 
-💳 Problemas con método de pago
+<h4> 💳 Problemas con método de pago </h4>
 
 El método Electronic Check está fuertemente asociado con mayor tasa de churn.
 
-🌐 Segmento de fibra óptica
+<h4> 🌐 Segmento de fibra óptica </h4>
 
 Los clientes que utilizan fibra óptica muestran mayor tasa de cancelación, lo que podría indicar problemas de precio o calidad percibida del servicio.
 
-⏳ Antigüedad del cliente
+<h4> ⏳ Antigüedad del cliente </h4>
 
 El riesgo de cancelación es más alto durante los primeros 12 meses de servicio.
 
-💡 Recomendaciones
+<h3>💡 Recomendaciones </h3>
 
 Basado en el análisis de datos, se sugieren las siguientes estrategias:
 
@@ -184,7 +172,7 @@ Revisar la calidad y competitividad del servicio de fibra óptica.
 
 Diseñar programas de fidelización durante el primer año.
 
-🚀 Próximos Pasos
+<h2> 🚀 Próximos Pasos </h2>
 
 Desarrollo de modelos predictivos de churn:
 
@@ -204,6 +192,6 @@ ROC-AUC
 
 Segmentación de clientes para campañas de retención.
 
-📘 Nota Final
+<h2> 📘 Nota Final </h2>
 
 Este proyecto fue desarrollado con fines educativos y analíticos como parte del Challenge Telecom X de Alura, aplicando técnicas de análisis de datos a un problema real de negocio.
